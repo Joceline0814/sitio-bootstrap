@@ -1,0 +1,584 @@
+<<<<<<< HEAD
+body{
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f6f7fb;
+  color: #1f2933;
+}
+
+header{
+  background: #1e40af;
+  color: white;
+  padding: 18px;    
+  text-align: center;
+}
+
+nav{
+  background: #0b2a7a;
+  padding: 10px;
+}
+
+nav ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+
+nav a:hover{
+  background: #facc15;
+  color: #0b2a7a;
+}
+
+main{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 18px;
+}
+
+section{
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+}
+
+footer{
+  background: #0f172a;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+}
+/* =========================
+   Estilos generales (B2)
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f6f7fb;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+/* Contenedor general para que no se vea pegado a los bordes */
+.main-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* =========================
+   Header / Footer
+   ========================= */
+
+header {
+  background: #1e40af;
+  color: #fff;
+  padding: 22px 16px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+footer {
+  background: #0f172a;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 14px;
+  margin-top: 24px;
+  font-size: 0.95rem;
+}
+
+/* =========================
+   Navegación (menú + hover)
+   ========================= */
+
+nav {
+  background: #0b2a7a;
+  padding: 10px 14px;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+nav a:hover {
+  background: #facc15;
+  color: #0b2a7a;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   Tarjetas / Secciones
+   ========================= */
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Flexbox para organizar artículos dentro de la sección */
+section.card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+article {
+  background: #ffffff;
+  border: 1px solid #edf2f7;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: #0b2a7a;
+}
+
+/* =========================
+   Imagen
+   ========================= */
+
+figure {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+  display: block;
+}
+
+figcaption {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+/* =========================
+   Listas y tablas
+   ========================= */
+
+ul, ol {
+  padding-left: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+th {
+  background: #e8efff;
+  color: #0b2a7a;
+}
+
+tr:hover td {
+  background: #f8fafc;
+}
+
+/* =========================
+   Formulario
+   ========================= */
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-family: inherit;
+}
+
+button {
+  background: #1e40af;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+/* =========================
+   Responsive básico (media query)
+   ========================= */
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .main-content {
+    padding: 14px;
+  }
+=======
+body{
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f6f7fb;
+  color: #1f2933;
+}
+
+header{
+  background: #1e40af;
+  color: white;
+  padding: 18px;    
+  text-align: center;
+}
+
+nav{
+  background: #0b2a7a;
+  padding: 10px;
+}
+
+nav ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+
+nav a:hover{
+  background: #facc15;
+  color: #0b2a7a;
+}
+
+main{
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 18px;
+}
+
+section{
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+}
+
+footer{
+  background: #0f172a;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+}
+/* =========================
+   Estilos generales (B2)
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f6f7fb;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+/* Contenedor general para que no se vea pegado a los bordes */
+.main-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* =========================
+   Header / Footer
+   ========================= */
+
+header {
+  background: #1e40af;
+  color: #fff;
+  padding: 22px 16px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+footer {
+  background: #0f172a;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 14px;
+  margin-top: 24px;
+  font-size: 0.95rem;
+}
+
+/* =========================
+   Navegación (menú + hover)
+   ========================= */
+
+nav {
+  background: #0b2a7a;
+  padding: 10px 14px;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+nav a:hover {
+  background: #facc15;
+  color: #0b2a7a;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   Tarjetas / Secciones
+   ========================= */
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* Flexbox para organizar artículos dentro de la sección */
+section.card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+article {
+  background: #ffffff;
+  border: 1px solid #edf2f7;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: #0b2a7a;
+}
+
+/* =========================
+   Imagen
+   ========================= */
+
+figure {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+  display: block;
+}
+
+figcaption {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+/* =========================
+   Listas y tablas
+   ========================= */
+
+ul, ol {
+  padding-left: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+th {
+  background: #e8efff;
+  color: #0b2a7a;
+}
+
+tr:hover td {
+  background: #f8fafc;
+}
+
+/* =========================
+   Formulario
+   ========================= */
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-family: inherit;
+}
+
+button {
+  background: #1e40af;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+/* =========================
+   Responsive básico (media query)
+   ========================= */
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .main-content {
+    padding: 14px;
+  }
+>>>>>>> 295f050d5569dbe68d3e17230dd221dcc44fd912
+}
